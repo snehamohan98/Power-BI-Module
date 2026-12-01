@@ -16,5 +16,10 @@ Performed grouping and aggregation using Power Query Editor. First, duplicated t
 Created relationships between tables using the Manage Relationships option in Power BI. First, established a relationship between the List of Orders and Order Details tables using the Order ID column with a One-to-Many relationship. Next, created a relationship between the Order Details and Sales Target tables using the Category column with a Many-to-Many relationship and Both cross-filter direction. Ensured that both relationships were active.
 
 
-#### PBI Assignment -2
-#### Project 
+### PBI Assignment -2
+1. Loaded the Amazingcart.xlsx dataset and created a Clustered Column Chart to show the countries with the highest number of orders using Count of Order ID.
+2. Used the Customer_Data.xlsx dataset and created a Line Chart to display the count of orders received per date.
+3. Used the Employee_Layoffs dataset and created a Pie Chart to visualize the locations with the highest number of layoffs using Sum of Total_Laid_Off.
+4. Created a new calculated column named New Total Price in the Customer Data table by multiplying Quantity with Price Per Unit using DAX. Compared the new column with the existing Total Price column.
+5. Created six DAX measures using SUM, COUNTROWS, COUNT, COUNTBLANK, MIN, and MAX to calculate the sum of a numerical column, total number of rows, valid records, missing values, smallest number, and largest number.
+
