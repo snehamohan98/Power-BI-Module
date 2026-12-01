@@ -1,5 +1,5 @@
 # Power-BI-Module
-Power BI Assignments containing data analysis,data cleanig,and visualization
+#### Power BI Assignment 1 containing data analysis,data cleanig,and visualization
 #### Import Data
 Imported the required datasets into Power BI using Excel and CSV files. The datasets included List of Orders, Order Details, and Sales Target. Used the Get Data option to connect and import the data into Power BI. Opened Power Query Editor to check the tables and prepare the data for further analysis.
 #### Data Transformation
@@ -15,3 +15,5 @@ Performed grouping and aggregation using Power Query Editor. First, duplicated t
 #### Data Modeling
 Created relationships between tables using the Manage Relationships option in Power BI. First, established a relationship between the List of Orders and Order Details tables using the Order ID column with a One-to-Many relationship. Next, created a relationship between the Order Details and Sales Target tables using the Category column with a Many-to-Many relationship and Both cross-filter direction. Ensured that both relationships were active.
 
+
+#### PBI Assignment -2
