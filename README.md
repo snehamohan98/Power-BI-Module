@@ -1,4 +1,4 @@
-# Power-BI-Assignments-sneha-mohan
+# Power-BI-Module
 Power BI Assignments containing data analysis,data cleanig,and visualization
 #### Import Data
 Imported the required datasets into Power BI using Excel and CSV files. The datasets included List of Orders, Order Details, and Sales Target. Used the Get Data option to connect and import the data into Power BI. Opened Power Query Editor to check the tables and prepare the data for further analysis.
